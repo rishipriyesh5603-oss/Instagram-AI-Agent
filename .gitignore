@@ -10,3 +10,8 @@ __pycache__/
 .idea/
 .vscode/
 "@ | Set-Content .gitignore
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
